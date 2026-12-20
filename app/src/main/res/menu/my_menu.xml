@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/About_menu_item"
+        android:title="About"
+        />
+
+    <item
+        android:id="@+id/Log_menu_item"
+        android:title="Log"
+        />
+
+    <item
+        android:id="@+id/Favorites_menu_item"
+        android:title="Favorites"
+        />
+
+    <item
+        android:id="@+id/App_Setting_menu_item"
+        android:title="App Setting" />
+    <item
+        android:id="@+id/Clear_menu_item"
+        android:title="Clear App data and Close"
+        />
+
+</menu>
