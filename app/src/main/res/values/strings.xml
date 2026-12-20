@@ -1,0 +1,46 @@
+<resources >
+    <string name="app_name">BLE Expanded</string>
+    <string name="enter_uuid">Or enter UUID of your beacon</string>
+    <string name="choose_uuid">Please choose beacon to find it</string>
+    <string name="find_beacon">Find my beacon</string>
+    <string name="ready">Ready</string>
+    <string name="save_to_favorites">Save to favorites</string>
+    <string name="Please_name_the_beacon">Please name the beacon</string>
+    <string name="beacon_address_is">Beacon address is :</string>
+    <string name="eg_My_bag_beacon">eg.. My bag beacon</string>
+    <string name="dialog_title">Do you want to save this beacon to favorites?</string>
+
+    <!-- please do not change below values-->
+    <string name="preference_file_key">preference_file_key1</string>
+    <string name="preference_file_key2">preference_file_key2</string>
+
+    <string name="string1">BLE-based Long-range Tracking System</string>
+    <string name="string2">Final Year Graduation Project</string>
+    <string name="string3">This project report is submitted to the Department of Computer Engineering at Umm Al-Qura University in partial fulfillment of the requirements for the degree of Bachelor of Science in Computer Engineering. </string>
+    <string name="string4">developer(s):</string>
+
+    <string name="string5">Faris Almaymani</string>
+
+
+    <string name="string7">Abdullah Hadidi</string>
+
+
+    <string name="string9">Suliman Alakbari</string>
+
+
+    <string name="string11">Ahmed alharthi</string>
+
+
+    <string name="string13">Mohammed Baghoza</string>
+
+
+    <string name="string15">University supervisor(s):</string>
+
+    <string name="string16">Dr. Waleed Alasmary</string>
+
+    <string name="string17">Department of Computer Engineering</string>
+
+
+
+
+</resources>
